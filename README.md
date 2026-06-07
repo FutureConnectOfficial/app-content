@@ -1,21 +1,41 @@
-# Bhakti Sangrah — Content Repository
+# App Content Repository
 
-Public content repository for the Bhakti Sangrah devotional app.
+Centralized public content repo for FutureConnect apps.
 
-## Files
+## Structure
 
-- `version.json` — version timestamp (updated on content changes)
-- `aartis.json` — aartis
-- `chalisas.json` — chalisas
-- `mantras.json` — mantras
-- `bhajans.json` — bhajans
-- `stotras.json` — stotras
-- `shloks.json` — shloks
-- `deities.json` — deity definitions
-- `meta.json` — app metadata (hero banner, tagline, featured content)
+```
+app_content/
+├── bhakti_sangrah/
+│   └── content/
+│       ├── version.json
+│       ├── meta.json
+│       ├── deities.json
+│       ├── aartis.json
+│       ├── chalisas.json
+│       ├── mantras.json
+│       ├── bhajans.json
+│       ├── stotras.json
+│       └── shloks.json
+└── [future apps here]
+```
 
-## Updates
+## Bhakti Sangrah Content
 
-Edit files here, update the timestamp in `version.json`, and push. The app will detect the new version and download updated content on next restart.
+When you update Bhakti Sangrah content:
 
-No subdirectories — all files at repo root for GitHub raw CDN access.
+1. Edit files in `bhakti_sangrah/content/`
+2. Update `version.json` with new Unix timestamp
+3. Commit and push
+4. App detects update on next restart (automatic)
+
+### Example Update
+
+```bash
+cd bhakti_sangrah/content
+# Edit aartis.json
+# Update version.json timestamp
+git add aartis.json version.json
+git commit -m "content: update ganesh aarti"
+git push origin main
+```
