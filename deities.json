@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "id": "ganesh",
+      "name": "Ganesh",
+      "hindiName": "गणेश",
+      "cardLabel": "गणेश जी",
+      "imageAsset": "",
+      "emoji": "🐘"
+    },
+    {
+      "id": "hanuman",
+      "name": "Hanuman",
+      "hindiName": "हनुमान",
+      "cardLabel": "हनुमान जी",
+      "imageAsset": "",
+      "emoji": "🚩"
+    },
+    {
+      "id": "lakshmi",
+      "name": "Lakshmi",
+      "hindiName": "लक्ष्मी",
+      "cardLabel": "माँ लक्ष्मी जी",
+      "imageAsset": "",
+      "emoji": "🪷"
+    },
+    {
+      "id": "shiv",
+      "name": "Shiv",
+      "hindiName": "शिव",
+      "cardLabel": "शिव जी",
+      "imageAsset": "",
+      "emoji": "🔱"
+    },
+    {
+      "id": "durga",
+      "name": "Durga",
+      "hindiName": "दुर्गा",
+      "cardLabel": "माँ दुर्गा जी",
+      "imageAsset": "",
+      "emoji": "🌺"
+    },
+    {
+      "id": "vishnu",
+      "name": "Vishnu",
+      "hindiName": "विष्णु",
+      "cardLabel": "विष्णु जी",
+      "imageAsset": "",
+      "emoji": "🪷"
+    },
+    {
+      "id": "krishna",
+      "name": "Krishna",
+      "hindiName": "कृष्ण",
+      "cardLabel": "श्री कृष्ण जी",
+      "imageAsset": "",
+      "emoji": "🦚"
+    },
+    {
+      "id": "ram",
+      "name": "Ram",
+      "hindiName": "राम",
+      "cardLabel": "श्री राम जी",
+      "imageAsset": "",
+      "emoji": "🏹"
+    },
+    {
+      "id": "sai_baba",
+      "name": "Sai Baba",
+      "hindiName": "साईं बाबा",
+      "cardLabel": "साईं बाबा",
+      "imageAsset": "",
+      "emoji": "🪔"
+    },
+    {
+      "id": "santoshi_mata",
+      "name": "Santoshi Mata",
+      "hindiName": "संतोषी माता",
+      "cardLabel": "माँ संतोषी जी",
+      "imageAsset": "",
+      "emoji": "🌸"
+    }
+  ]
+}

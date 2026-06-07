@@ -1,0 +1,144 @@
+{
+  "items": [
+    {
+      "id": "gayatri_mantra",
+      "type": "mantra",
+      "deityId": "gayatri",
+      "title": "Gayatri Mantra",
+      "hindiTitle": "गायत्री मंत्र",
+      "lines": [
+        "ॐ भूर्भुवः स्वः।",
+        "तत्सवितुर्वरेण्यं।",
+        "भर्गो देवस्य धीमहि।",
+        "धियो यो नः प्रचोदयात्॥"
+      ]
+    },
+    {
+      "id": "mahamrityunjaya_mantra",
+      "type": "mantra",
+      "deityId": "shiva",
+      "title": "Mahamrityunjaya Mantra",
+      "hindiTitle": "महामृत्युंजय मंत्र",
+      "lines": [
+        "ॐ त्र्यम्बकं यजामहे",
+        "सुगन्धिं पुष्टिवर्धनम्।",
+        "उर्वारुकमिव बन्धनान्",
+        "मृत्योर्मुक्षीय मामृतात्॥"
+      ]
+    },
+    {
+      "id": "om_namah_shivaya",
+      "type": "mantra",
+      "deityId": "shiva",
+      "title": "Om Namah Shivaya",
+      "hindiTitle": "ॐ नमः शिवाय",
+      "lines": ["ॐ नमः शिवाय॥"]
+    },
+    {
+      "id": "hare_krishna_mahamantra",
+      "type": "mantra",
+      "deityId": "krishna",
+      "title": "Hare Krishna Mahamantra",
+      "hindiTitle": "हरे कृष्ण महामंत्र",
+      "lines": [
+        "हरे कृष्ण हरे कृष्ण",
+        "कृष्ण कृष्ण हरे हरे।",
+        "हरे राम हरे राम",
+        "राम राम हरे हरे॥"
+      ]
+    },
+    {
+      "id": "om_gan_ganapataye_namah",
+      "type": "mantra",
+      "deityId": "ganesh",
+      "title": "Om Gan Ganapataye Namah",
+      "hindiTitle": "ॐ गं गणपतये नमः",
+      "lines": ["ॐ गं गणपतये नमः॥"]
+    },
+    {
+      "id": "om_namo_bhagavate_vasudevaya",
+      "type": "mantra",
+      "deityId": "krishna",
+      "title": "Om Namo Bhagavate Vasudevaya",
+      "hindiTitle": "ॐ नमो भगवते वासुदेवाय",
+      "lines": ["ॐ नमो भगवते वासुदेवाय॥"]
+    },
+    {
+      "id": "om_shreem_mahalakshmiyei_namah",
+      "type": "mantra",
+      "deityId": "lakshmi",
+      "title": "Om Shreem Mahalakshmiyei Namah",
+      "hindiTitle": "ॐ श्रीं महालक्ष्म्यै नमः",
+      "lines": ["ॐ श्रीं महालक्ष्म्यै नमः॥"]
+    },
+    {
+      "id": "om_aim_hreem_kleem_chamundaye_viche",
+      "type": "mantra",
+      "deityId": "durga",
+      "title": "Om Aim Hreem Kleem Chamundaye Viche",
+      "hindiTitle": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे",
+      "lines": ["ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे॥"]
+    },
+    {
+      "id": "ram_tarak_mantra",
+      "type": "mantra",
+      "deityId": "rama",
+      "title": "Ram Tarak Mantra",
+      "hindiTitle": "राम तारक मंत्र",
+      "lines": ["श्री राम जय राम जय जय राम॥"]
+    },
+    {
+      "id": "hanuman_beej_mantra",
+      "type": "mantra",
+      "deityId": "hanuman",
+      "title": "Hanuman Beej Mantra",
+      "hindiTitle": "हनुमान बीज मंत्र",
+      "lines": ["ॐ ऐं भ्रीम हनुमते", "श्री रामदूताय नमः॥"]
+    },
+    {
+      "id": "shree_ram_jai_ram_jai_jai_ram",
+      "type": "mantra",
+      "deityId": "rama",
+      "title": "Shree Ram Jai Ram Jai Jai Ram",
+      "hindiTitle": "श्री राम जय राम जय जय राम",
+      "lines": ["श्री राम जय राम जय जय राम॥"]
+    },
+    {
+      "id": "om_sai_namo_namah",
+      "type": "mantra",
+      "deityId": "sai_baba",
+      "title": "Om Sai Namo Namah",
+      "hindiTitle": "ॐ साईं नमो नमः",
+      "lines": [
+        "ॐ साईं नमो नमः।",
+        "श्री साईं नमो नमः।",
+        "जय जय साईं नमो नमः।",
+        "सद्गुरु साईं नमो नमः॥"
+      ]
+    },
+    {
+      "id": "om_dum_durgaye_namah",
+      "type": "mantra",
+      "deityId": "durga",
+      "title": "Om Dum Durgaye Namah",
+      "hindiTitle": "ॐ दुं दुर्गायै नमः",
+      "lines": ["ॐ दुं दुर्गायै नमः॥"]
+    },
+    {
+      "id": "om_kreem_kalikayai_namah",
+      "type": "mantra",
+      "deityId": "kali",
+      "title": "Om Kreem Kalikayai Namah",
+      "hindiTitle": "ॐ क्रीं कालिकायै नमः",
+      "lines": ["ॐ क्रीं कालिकायै नमः॥"]
+    },
+    {
+      "id": "om_saraswatyai_namah",
+      "type": "mantra",
+      "deityId": "saraswati",
+      "title": "Om Saraswatyai Namah",
+      "hindiTitle": "ॐ सरस्वत्यै नमः",
+      "lines": ["ॐ सरस्वत्यै नमः॥"]
+    }
+  ]
+}

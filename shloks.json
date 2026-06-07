@@ -1,0 +1,205 @@
+{
+  "items": [
+    {
+      "id": "vakratunda_mahakaya",
+      "type": "shlok",
+      "deityId": "ganesh",
+      "title": "Vakratunda Mahakaya",
+      "hindiTitle": "वक्रतुण्ड महाकाय",
+      "lines": [
+        "वक्रतुण्ड महाकाय",
+        "सूर्यकोटि समप्रभ।",
+        "निर्विघ्नं कुरु मे देव",
+        "सर्वकार्येषु सर्वदा॥"
+      ]
+    },
+    {
+      "id": "guru_brahma_guru_vishnu",
+      "type": "shlok",
+      "deityId": "guru",
+      "title": "Guru Brahma Guru Vishnu",
+      "hindiTitle": "गुरु ब्रह्मा गुरु विष्णु",
+      "lines": [
+        "गुरुर्ब्रह्मा गुरुर्विष्णुः",
+        "गुरुर्देवो महेश्वरः।",
+        "गुरुः साक्षात् परं ब्रह्म",
+        "तस्मै श्रीगुरवे नमः॥"
+      ]
+    },
+    {
+      "id": "karagre_vasate_lakshmi",
+      "type": "shlok",
+      "deityId": "lakshmi",
+      "title": "Karagre Vasate Lakshmi",
+      "hindiTitle": "कराग्रे वसते लक्ष्मी",
+      "lines": [
+        "कराग्रे वसते लक्ष्मीः",
+        "करमध्ये सरस्वती।",
+        "करमूले तु गोविन्दः",
+        "प्रभाते करदर्शनम्॥"
+      ]
+    },
+    {
+      "id": "tvameva_mata_cha_pita_tvameva",
+      "type": "shlok",
+      "deityId": "universal",
+      "title": "Tvameva Mata Cha Pita Tvameva",
+      "hindiTitle": "त्वमेव माता च पिता त्वमेव",
+      "lines": [
+        "त्वमेव माता च पिता त्वमेव।",
+        "त्वमेव बन्धुश्च सखा त्वमेव।",
+        "त्वमेव विद्या द्रविणं त्वमेव।",
+        "त्वमेव सर्वं मम देव देव॥"
+      ]
+    },
+    {
+      "id": "sarve_bhavantu_sukhinah",
+      "type": "shlok",
+      "deityId": "universal",
+      "title": "Sarve Bhavantu Sukhinah",
+      "hindiTitle": "सर्वे भवन्तु सुखिनः",
+      "lines": [
+        "सर्वे भवन्तु सुखिनः।",
+        "सर्वे सन्तु निरामयाः।",
+        "सर्वे भद्राणि पश्यन्तु।",
+        "मा कश्चिद् दुःखभाग्भवेत्॥"
+      ]
+    },
+    {
+      "id": "asato_ma_sadgamaya",
+      "type": "shlok",
+      "deityId": "universal",
+      "title": "Asato Ma Sadgamaya",
+      "hindiTitle": "असतो मा सद्गमय",
+      "lines": [
+        "असतो मा सद्गमय।",
+        "तमसो मा ज्योतिर्गमय।",
+        "मृत्योर्मा अमृतं गमय॥",
+        "ॐ शान्तिः शान्तिः शान्तिः॥"
+      ]
+    },
+    {
+      "id": "shubham_karoti_kalyanam",
+      "type": "shlok",
+      "deityId": "deepa",
+      "title": "Shubham Karoti Kalyanam",
+      "hindiTitle": "शुभं करोति कल्याणम्",
+      "lines": [
+        "शुभं करोति कल्याणम्।",
+        "आरोग्यं धनसंपदः।",
+        "शत्रुबुद्धिविनाशाय।",
+        "दीपज्योतिर्नमोऽस्तुते॥"
+      ]
+    },
+    {
+      "id": "ya_kundendu_tusharahara_dhavala",
+      "type": "shlok",
+      "deityId": "saraswati",
+      "title": "Ya Kundendu Tusharahara Dhavala",
+      "hindiTitle": "या कुन्देन्दु तुषारहार धवला",
+      "lines": [
+        "या कुन्देन्दु तुषारहार धवला।",
+        "या शुभ्रवस्त्रावृता।",
+        "या वीणावरदण्डमण्डितकरा।",
+        "या श्वेतपद्मासना॥",
+        "",
+        "या ब्रह्माच्युत शंकरप्रभृतिभिः।",
+        "देवैः सदा वन्दिता।",
+        "सा मां पातु सरस्वती भगवती।",
+        "निःशेषजाड्यापहा॥"
+      ]
+    },
+    {
+      "id": "krishnaaya_vasudevaya",
+      "type": "shlok",
+      "deityId": "krishna",
+      "title": "Krishnaaya Vasudevaya",
+      "hindiTitle": "कृष्णाय वासुदेवाय",
+      "lines": [
+        "कृष्णाय वासुदेवाय",
+        "हरये परमात्मने।",
+        "प्रणतः क्लेशनाशाय",
+        "गोविन्दाय नमो नमः॥"
+      ]
+    },
+    {
+      "id": "gajananam_bhutaganadi_sevitam",
+      "type": "shlok",
+      "deityId": "ganesh",
+      "title": "Gajananam Bhutaganadi Sevitam",
+      "hindiTitle": "गजाननं भूतगणादि सेवितम्",
+      "lines": [
+        "गजाननं भूतगणादि सेवितम्।",
+        "कपित्थजम्बूफलचारुभक्षणम्।",
+        "उमासुतं शोकविनाशकारणम्।",
+        "नमामि विघ्नेश्वर पादपङ्कजम्॥"
+      ]
+    },
+    {
+      "id": "om_sahana_vavatu",
+      "type": "shlok",
+      "deityId": "universal",
+      "title": "Om Sahana Vavatu",
+      "hindiTitle": "ॐ सह नाववतु",
+      "lines": [
+        "ॐ सह नाववतु।",
+        "सह नौ भुनक्तु।",
+        "सह वीर्यं करवावहै।",
+        "तेजस्विनावधीतमस्तु मा विद्विषावहै॥",
+        "ॐ शान्तिः शान्तिः शान्तिः॥"
+      ]
+    },
+    {
+      "id": "kayena_vacha",
+      "type": "shlok",
+      "deityId": "universal",
+      "title": "Kayena Vacha",
+      "hindiTitle": "कायेन वाचा",
+      "lines": [
+        "कायेन वाचा मनसेंद्रियैर्वा।",
+        "बुद्ध्यात्मना वा प्रकृतिस्वभावात्।",
+        "करोमि यद्यत् सकलं परस्मै।",
+        "नारायणायेति समर्पयामि॥"
+      ]
+    },
+    {
+      "id": "deepajyoti_parabrahma",
+      "type": "shlok",
+      "deityId": "deepa",
+      "title": "Deepajyoti Parabrahma",
+      "hindiTitle": "दीपज्योति परब्रह्म",
+      "lines": [
+        "दीपज्योतिः परब्रह्म।",
+        "दीपज्योतिर्जनार्दनः।",
+        "दीपो हरतु मे पापम्।",
+        "दीपज्योतिर्नमोऽस्तुते॥"
+      ]
+    },
+    {
+      "id": "brahma_murari_tripurantakari",
+      "type": "shlok",
+      "deityId": "navagraha",
+      "title": "Brahma Murari Tripurantakari",
+      "hindiTitle": "ब्रह्मा मुरारि त्रिपुरान्तकारी",
+      "lines": [
+        "ब्रह्मा मुरारिस्त्रिपुरान्तकारी",
+        "भानुः शशी भूमिसुतो बुधश्च।",
+        "गुरुश्च शुक्रः शनिराहुकेतवः",
+        "सर्वे ग्रहाः शान्तिकरा भवन्तु॥"
+      ]
+    },
+    {
+      "id": "vasudeva_sutam_devam",
+      "type": "shlok",
+      "deityId": "krishna",
+      "title": "Vasudeva Sutam Devam",
+      "hindiTitle": "वसुदेवसुतं देवं",
+      "lines": [
+        "वसुदेवसुतं देवं",
+        "कंसचाणूरमर्दनम्।",
+        "देवकीपरमानन्दं",
+        "कृष्णं वन्दे जगद्गुरुम्॥"
+      ]
+    }
+  ]
+}
